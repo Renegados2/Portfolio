@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://joanvila.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/classtrace/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/classtrace/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/ca/classtrace/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/classtrace/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/es/classtrace/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/classtrace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/classtrace/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/mudae-manager/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/mudae-manager/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/ca/mudae-manager/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/mudae-manager/"/>
+  </url>
+  <url>
+    <loc>https://joanvila.dev/es/mudae-manager/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joanvila.dev/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://joanvila.dev/ca/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joanvila.dev/es/mudae-manager/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joanvila.dev/mudae-manager/"/>
+  </url>
+</urlset>

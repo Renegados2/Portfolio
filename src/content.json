@@ -1,0 +1,642 @@
+{
+  "site": "https://joanvila.dev",
+  "name": "Joan Vila Monguia",
+  "short_name": "Joan Vila",
+  "email": "joanvila2006@gmail.com",
+  "github": "https://github.com/Renegados2",
+  "linkedin": "https://www.linkedin.com/in/joan-vila-monguia",
+  "city": "Lleida",
+  "knows": [
+    "JavaScript",
+    "TypeScript",
+    "Vue.js",
+    "Angular",
+    "Flutter",
+    "Tailwind CSS",
+    "Bootstrap",
+    "HTML",
+    "CSS",
+    "PHP",
+    "Java",
+    "Go",
+    "Python",
+    "C++",
+    "Django",
+    "Express",
+    "Laravel",
+    "CodeIgniter",
+    "MySQL",
+    "Git",
+    "Sage X3"
+  ],
+  "spoken": [
+    [
+      "ca",
+      "native"
+    ],
+    [
+      "es",
+      "native"
+    ],
+    [
+      "en",
+      "cert"
+    ]
+  ],
+  "projects": [
+    {
+      "id": "classtrace",
+      "name": "ClassTrace",
+      "kind": "app",
+      "text": "d6",
+      "tech": [
+        "Django",
+        "Python",
+        "JavaScript"
+      ],
+      "repo": "https://github.com/Renegados2/ClassTrace",
+      "role": "contributor",
+      "code": {
+        "programmingLanguage": [
+          "Python",
+          "JavaScript"
+        ],
+        "keywords": "Django"
+      }
+    },
+    {
+      "id": "mudae-manager",
+      "name": "Mudae Manager",
+      "kind": "web",
+      "text": "d7",
+      "tech": [
+        "TypeScript",
+        "HTML",
+        "CSS"
+      ],
+      "repo": "https://github.com/Renegados2/mudae-manager",
+      "role": "author",
+      "live": "https://mudae.renega2.com",
+      "code": {
+        "programmingLanguage": [
+          "TypeScript"
+        ],
+        "keywords": "Vite, IndexedDB"
+      }
+    },
+    {
+      "id": "pokedex",
+      "name": "Pokedex",
+      "kind": "web",
+      "text": "d0",
+      "tech": [
+        "Angular",
+        "Tailwind CSS"
+      ],
+      "repo": "https://github.com/Renegados2/Pokedex",
+      "role": "author",
+      "live": "https://pokedex.joanvila.dev"
+    },
+    {
+      "id": "spotydaw",
+      "name": "SpotyDAW",
+      "kind": "app",
+      "text": "d1",
+      "tech": [
+        "Angular",
+        "Tailwind CSS"
+      ],
+      "repo": "https://github.com/Renegados2/SpotyDAW",
+      "role": "author"
+    },
+    {
+      "id": "chose-your-life",
+      "name": "Chose your Life",
+      "kind": "app",
+      "text": "d2",
+      "tech": [
+        "Angular",
+        "Tailwind CSS",
+        "Express"
+      ],
+      "repo": "https://github.com/Renegados2/Chose-your-life-CyL",
+      "role": "contributor"
+    },
+    {
+      "id": "wumpus",
+      "name": "Wumpus",
+      "kind": "game",
+      "text": "d3",
+      "tech": [
+        "Java"
+      ],
+      "repo": "https://github.com/Renegados2/A3P3WumpusProject",
+      "role": "contributor"
+    },
+    {
+      "id": "castle-defense",
+      "name": "Castle Defense",
+      "kind": "game",
+      "text": "d4",
+      "tech": [
+        "Java"
+      ],
+      "repo": "https://github.com/Renegados2/A2P2CastleDefenseProject",
+      "role": "contributor"
+    }
+  ],
+  "skills": [
+    {
+      "key": "sk0",
+      "icon": "frontend",
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "Vue.js",
+        "Angular",
+        "Flutter",
+        "Tailwind CSS",
+        "Bootstrap",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "key": "sk1",
+      "icon": "backend",
+      "items": [
+        "PHP",
+        "Java",
+        "Go",
+        "Python",
+        "Django",
+        "C++",
+        "Laravel",
+        "CodeIgniter",
+        "MySQL"
+      ]
+    },
+    {
+      "key": "sk2",
+      "icon": "tools",
+      "items": [
+        "Git",
+        "Sage X3"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "key": "gei",
+      "start": "2026",
+      "end": null,
+      "school": "Universitat de Lleida",
+      "tag": "status"
+    },
+    {
+      "key": "daw",
+      "start": "2024",
+      "end": "2026",
+      "school": "Institut Caparrella",
+      "tag": "honours"
+    },
+    {
+      "key": "smx",
+      "start": "2022",
+      "end": "2024",
+      "school": "Institut Caparrella",
+      "tag": null
+    }
+  ],
+  "strings": {
+    "en": {
+      "title": "Joan Vila | Web developer in Lleida",
+      "desc": "Portfolio of Joan Vila Monguia, web developer in Lleida: ClassTrace (Django, Python), a Pokédex in Angular, and Computer Engineering studies at UdL.",
+      "loc": "en_GB",
+      "job": "Web developer",
+      "skip": "Skip to content",
+      "pick": "Language",
+      "role": "web developer in Lleida",
+      "intro": "I build web apps with Angular and Django. I did SMX and DAW at Caparrella, finishing DAW with highest honours.",
+      "projects": "Projects",
+      "open": "Open it",
+      "code": "Code",
+      "of": "of",
+      "skills": "Technical skills",
+      "studies": "Qualifications and languages",
+      "studying": "Studying Computer Engineering (GEI) at UdL",
+      "present": "present",
+      "status": "Currently",
+      "honours": "Highest honours (Matrícula de Honor)",
+      "smx": "SMX, Microcomputer Systems and Networks",
+      "smxd": "Intermediate vocational training in computer assembly and maintenance, operating systems and local networks.",
+      "daw": "DAW, Web Application Development",
+      "dawd": "Higher vocational training in programming, databases and web development, from front end to deployment.",
+      "gei": "GEI, Computer Engineering degree",
+      "geid": "Computer systems, networks, software engineering and information systems.",
+      "langs_h": "Languages",
+      "ca": "Catalan",
+      "es": "Spanish",
+      "en": "English",
+      "native": "Native",
+      "cert": "B2 certificate",
+      "find": "Contact",
+      "toDark": "Black theme",
+      "toLight": "Light theme",
+      "nav0": "Projects",
+      "nav1": "Skills",
+      "nav2": "Qualifications",
+      "nav3": "Contact",
+      "d0": "A pixel-art Pokédex. Search by name or number for details, evolutions, shiny form and cry, loaded from the PokeAPI.",
+      "commission": "Have a commission in mind? We can talk.",
+      "more": "Details",
+      "d6": "A puzzle game for learning to program with blocks, then Python. Runs on my own sandboxed interpreter. I built practically all of it.",
+      "d1": "A music player: search songs, add tracks by URL and mark favourites. Saved in the browser.",
+      "d2": "HackEPS 2025 prototype ranking Los Angeles neighbourhoods by your preferences. I processed a teammate's data and built part of the front end. Metrics are random placeholders.",
+      "d3": "Hunt the Wumpus in the Java console, team of three: MVC, moving bats, power-ups and mazes from a file. I wrote most of the maze logic.",
+      "d4": "Castle defence in the Java console, team of three: three difficulty levels and stackable towers. I reworked enemy movement and attacks.",
+      "sk0": "Front end",
+      "sk1": "Back end",
+      "sk2": "Tools",
+      "navmain": "Main",
+      "ogalt": "Joan Vila's R2 logo",
+      "d7": "Organises your collection from Mudae, a Discord bot: import it, drag to sort, group and copy the command. No server: data stays in your browser."
+    },
+    "ca": {
+      "title": "Joan Vila | Desenvolupador web a Lleida",
+      "desc": "Portafolis de Joan Vila Monguia, programador web a Lleida: ClassTrace (Django, Python), una Pokédex amb Angular i estudis d'Informàtica a la UdL.",
+      "loc": "ca_ES",
+      "job": "Desenvolupador web",
+      "skip": "Ves al contingut",
+      "pick": "Idioma",
+      "role": "desenvolupador web a Lleida",
+      "intro": "Faig aplicacions web amb Angular i Django. Vaig fer SMX i DAW al Caparrella, i vaig acabar DAW amb matrícula d'honor.",
+      "projects": "Projectes",
+      "open": "Obre'l",
+      "code": "Codi",
+      "of": "de",
+      "skills": "Tecnologies",
+      "studies": "Títols i idiomes",
+      "studying": "Estudiant Enginyeria Informàtica (GEI) a la UdL",
+      "present": "actualitat",
+      "status": "Actualment",
+      "honours": "Matrícula d'honor",
+      "smx": "SMX, Sistemes Microinformàtics i Xarxes",
+      "smxd": "Cicle formatiu de grau mitjà en muntatge i manteniment d'equips, sistemes operatius i xarxes locals.",
+      "daw": "DAW, Desenvolupament d'Aplicacions Web",
+      "dawd": "Cicle formatiu de grau superior en programació, bases de dades i desenvolupament web, del front end al desplegament.",
+      "gei": "GEI, Grau en Enginyeria Informàtica",
+      "geid": "Sistemes informàtics, xarxes, enginyeria del programari i sistemes d'informació.",
+      "langs_h": "Idiomes",
+      "ca": "Català",
+      "es": "Castellà",
+      "en": "Anglès",
+      "native": "Natiu",
+      "cert": "Títol B2",
+      "find": "Contacte",
+      "toDark": "Tema negre",
+      "toLight": "Tema clar",
+      "nav0": "Projectes",
+      "nav1": "Tecnologies",
+      "nav2": "Títols",
+      "nav3": "Contacte",
+      "d0": "Una Pokédex pixel art. Cerca per nom o número: detalls, evolucions, forma shiny i crit, carregats des de la PokeAPI.",
+      "commission": "Si tens un encàrrec, en podem parlar.",
+      "more": "Detalls",
+      "d6": "Un joc de trencaclosques per aprendre a programar amb blocs i Python. S'executa en un intèrpret propi i aïllat. L'he fet pràcticament tot.",
+      "d1": "Un reproductor de música: cerca cançons, afegeix pistes per URL i marca preferides. Es desa al navegador.",
+      "d2": "Prototip de la HackEPS 2025 que ordena barris de Los Angeles segons les teves preferències. Vaig processar les dades d'una altra persona de l'equip i vaig fer part del front end. Les mètriques són aleatòries.",
+      "d3": "Hunt the Wumpus a la consola de Java, equip de tres: MVC, ratpenats que es mouen, poders i laberints des d'un fitxer. La major part de la lògica del laberint és meva.",
+      "d4": "Defensa d'un castell a la consola de Java, equip de tres: tres nivells de dificultat i torres apilables. Vaig refer el moviment i els atacs dels enemics.",
+      "sk0": "Front end",
+      "sk1": "Back end",
+      "sk2": "Eines",
+      "navmain": "Principal",
+      "ogalt": "Logotip R2 de Joan Vila",
+      "d7": "Ordena la teva col·lecció de Mudae, un bot de Discord: importa-la, arrossega, agrupa i copia la comanda. Sense servidor: les dades es queden al navegador."
+    },
+    "es": {
+      "title": "Joan Vila | Desarrollador web en Lleida",
+      "desc": "Portfolio de Joan Vila Monguia, programador web en Lleida: ClassTrace (Django, Python), una Pokédex en Angular y estudios de Informática en la UdL.",
+      "loc": "es_ES",
+      "job": "Desarrollador web",
+      "skip": "Saltar al contenido",
+      "pick": "Idioma",
+      "role": "desarrollador web en Lleida",
+      "intro": "Hago aplicaciones web con Angular y Django. Hice SMX y DAW en Caparrella, y terminé DAW con matrícula de honor.",
+      "projects": "Proyectos",
+      "open": "Abrir",
+      "code": "Código",
+      "of": "de",
+      "skills": "Tecnologías",
+      "studies": "Títulos e idiomas",
+      "studying": "Estudiando Ingeniería Informática (GEI) en la UdL",
+      "present": "actualidad",
+      "status": "Actualmente",
+      "honours": "Matrícula de honor",
+      "smx": "SMX, Sistemas Microinformáticos y Redes",
+      "smxd": "Ciclo formativo de grado medio en montaje y mantenimiento de equipos, sistemas operativos y redes locales.",
+      "daw": "DAW, Desarrollo de Aplicaciones Web",
+      "dawd": "Ciclo formativo de grado superior en programación, bases de datos y desarrollo web, del front end al despliegue.",
+      "gei": "GEI, Grado en Ingeniería Informática",
+      "geid": "Sistemas informáticos, redes, ingeniería del software y sistemas de información.",
+      "langs_h": "Idiomas",
+      "ca": "Catalán",
+      "es": "Castellano",
+      "en": "Inglés",
+      "native": "Nativo",
+      "cert": "Título B2",
+      "find": "Contacto",
+      "toDark": "Tema negro",
+      "toLight": "Tema claro",
+      "nav0": "Proyectos",
+      "nav1": "Tecnologías",
+      "nav2": "Títulos",
+      "nav3": "Contacto",
+      "d0": "Una Pokédex pixel art. Busca por nombre o número: detalles, evoluciones, forma shiny y grito, cargados desde la PokeAPI.",
+      "commission": "Si tienes un encargo, podemos hablarlo.",
+      "more": "Detalles",
+      "d6": "Un juego de puzles para aprender a programar con bloques y Python. Se ejecuta en un intérprete propio y aislado. Lo he hecho prácticamente todo.",
+      "d1": "Un reproductor de música: busca canciones, añade pistas por URL y marca favoritas. Se guarda en el navegador.",
+      "d2": "Prototipo de la HackEPS 2025 que ordena barrios de Los Ángeles según tus preferencias. Procesé los datos de otra persona del equipo e hice parte del front end. Las métricas son aleatorias.",
+      "d3": "Hunt the Wumpus en la consola de Java, equipo de tres: MVC, murciélagos que se mueven, poderes y laberintos desde un archivo. La mayor parte de la lógica del laberinto es mía.",
+      "d4": "Defensa de un castillo en la consola de Java, equipo de tres: tres niveles de dificultad y torres apilables. Rehíce el movimiento y los ataques de los enemigos.",
+      "sk0": "Front end",
+      "sk1": "Back end",
+      "sk2": "Herramientas",
+      "navmain": "Principal",
+      "ogalt": "Logotipo R2 de Joan Vila",
+      "d7": "Ordena tu colección de Mudae, un bot de Discord: impórtala, arrastra, agrupa y copia el comando. Sin servidor: los datos se quedan en el navegador."
+    }
+  },
+  "pages": {
+    "classtrace": {
+      "en": {
+        "title": "ClassTrace: block puzzle game with Python | Joan Vila",
+        "desc": "ClassTrace is an educational puzzle game by Joan Vila Monguia: students program with blocks, switch to Python and back, and teachers follow their progress.",
+        "back": "← All projects",
+        "intro": "An educational puzzle game: you program with blocks and can switch to real Python.",
+        "tag": "Django, Python, JavaScript",
+        "sections": [
+          {
+            "title": "What it is",
+            "text": "People usually learn to code with blocks that never become real code, or with a blank Python file. ClassTrace sits in between: numbers move on conveyor belts, so students can see what their program does.",
+            "icon": "case-about"
+          },
+          {
+            "title": "How you play",
+            "list": [
+              "Students join with a code and snap blocks together to move numbers from the input belt to the output belt.",
+              "The </> button turns the blocks into Python, and Python back into blocks.",
+              "DUM-E, a pixel-art robot, explains each run and points out the broken block."
+            ],
+            "icon": "case-play"
+          },
+          {
+            "title": "For teachers",
+            "list": [
+              "Teachers create activities, follow each student’s progress and answer help requests in a live chat.",
+              "AI can give students hints and help teachers with summaries and level drafts. It never grades, and the game also works with it turned off."
+            ],
+            "icon": "case-teacher"
+          },
+          {
+            "title": "How it is built",
+            "list": [
+              "Django on the server and plain JavaScript for the game, with no framework.",
+              "Student programs run on a custom interpreter that never calls exec or eval, in a separate process with time and memory limits (2 seconds and 128 MB by default).",
+              "Python is turned back into blocks with Python’s own parser.",
+              "The AI goes through a single service that checks every reply and sends no personal data. If it fails, the app shows fixed messages."
+            ],
+            "icon": "case-built"
+          },
+          {
+            "title": "My part and the code",
+            "text": "I’m Joan Vila Monguia, and I wrote practically all of it.",
+            "link": "See the code on GitHub",
+            "icon": "case-mine"
+          }
+        ]
+      },
+      "ca": {
+        "title": "ClassTrace: joc de blocs que passa a Python | Joan Vila",
+        "desc": "ClassTrace és un joc educatiu de Joan Vila Monguia: l’alumnat programa amb blocs, passa a Python i torna, i el professorat en segueix el progrés.",
+        "back": "← Tots els projectes",
+        "intro": "Un joc educatiu de trencaclosques: programes amb blocs i pots passar a Python de veritat.",
+        "tag": "Django, Python, JavaScript",
+        "sections": [
+          {
+            "title": "Què és",
+            "text": "Normalment s’aprèn a programar amb blocs que mai no arriben a ser codi real, o amb un fitxer de Python en blanc. ClassTrace queda al mig: els números es mouen per cintes transportadores i així es veu què fa el programa.",
+            "icon": "case-about"
+          },
+          {
+            "title": "Com es juga",
+            "list": [
+              "L’alumnat entra amb un codi i encaixa blocs per moure números de la cinta d’entrada a la de sortida.",
+              "El botó </> converteix els blocs en Python, i el Python en blocs.",
+              "DUM-E, un robot pixel art, explica cada execució i assenyala el bloc que falla."
+            ],
+            "icon": "case-play"
+          },
+          {
+            "title": "Per al professorat",
+            "list": [
+              "El professorat crea activitats, segueix el progrés de cada alumne i respon les peticions d’ajuda en un xat en directe.",
+              "La IA pot donar pistes a l’alumnat i ajudar el professorat amb resums i esborranys de nivells. No posa mai notes, i el joc també funciona amb la IA desactivada."
+            ],
+            "icon": "case-teacher"
+          },
+          {
+            "title": "Com està fet",
+            "list": [
+              "Django al servidor i JavaScript pur per al joc, sense cap framework.",
+              "Els programes s’executen amb un intèrpret propi que no crida mai exec ni eval, en un procés a part amb límits de temps i memòria (2 segons i 128 MB per defecte).",
+              "El Python es torna a convertir en blocs amb l’analitzador del mateix Python.",
+              "La IA passa per un únic servei que revisa cada resposta i no envia dades personals. Si falla, l’aplicació mostra missatges fixos."
+            ],
+            "icon": "case-built"
+          },
+          {
+            "title": "La meva part i el codi",
+            "text": "Soc Joan Vila Monguia i l’he fet pràcticament tot.",
+            "link": "Mira el codi a GitHub",
+            "icon": "case-mine"
+          }
+        ]
+      },
+      "es": {
+        "title": "ClassTrace: juego de bloques que pasa a Python | Joan Vila",
+        "desc": "ClassTrace es un juego educativo de Joan Vila Monguia: el alumnado programa con bloques, pasa a Python y vuelve, y el profesorado sigue su progreso.",
+        "back": "← Todos los proyectos",
+        "intro": "Un juego educativo de puzles: programas con bloques y puedes pasar a Python de verdad.",
+        "tag": "Django, Python, JavaScript",
+        "sections": [
+          {
+            "title": "Qué es",
+            "text": "Normalmente se aprende a programar con bloques que nunca llegan a ser código real, o con un archivo de Python en blanco. ClassTrace está en medio: los números se mueven por cintas transportadoras y así se ve qué hace el programa.",
+            "icon": "case-about"
+          },
+          {
+            "title": "Cómo se juega",
+            "list": [
+              "El alumnado entra con un código y encaja bloques para mover números de la cinta de entrada a la de salida.",
+              "El botón </> convierte los bloques en Python, y el Python en bloques.",
+              "DUM-E, un robot pixel art, explica cada ejecución y señala el bloque que falla."
+            ],
+            "icon": "case-play"
+          },
+          {
+            "title": "Para el profesorado",
+            "list": [
+              "El profesorado crea actividades, sigue el progreso de cada alumno y responde las peticiones de ayuda en un chat en directo.",
+              "La IA puede dar pistas al alumnado y ayudar al profesorado con resúmenes y borradores de niveles. Nunca pone notas, y el juego también funciona con la IA desactivada."
+            ],
+            "icon": "case-teacher"
+          },
+          {
+            "title": "Cómo está hecho",
+            "list": [
+              "Django en el servidor y JavaScript puro para el juego, sin ningún framework.",
+              "Los programas se ejecutan con un intérprete propio que nunca llama a exec ni eval, en un proceso aparte con límites de tiempo y memoria (2 segundos y 128 MB por defecto).",
+              "El Python se vuelve a convertir en bloques con el analizador del propio Python.",
+              "La IA pasa por un único servicio que revisa cada respuesta y no envía datos personales. Si falla, la aplicación muestra mensajes fijos."
+            ],
+            "icon": "case-built"
+          },
+          {
+            "title": "Mi parte y el código",
+            "text": "Soy Joan Vila Monguia y he hecho prácticamente todo.",
+            "link": "Ver el código en GitHub",
+            "icon": "case-mine"
+          }
+        ]
+      }
+    },
+    "mudae-manager": {
+      "en": {
+        "title": "Mudae Manager: sort your Mudae collection | Joan Vila",
+        "desc": "Mudae Manager, a web app by Joan Vila Monguia in strict TypeScript: import your Discord Mudae collection, sort it by dragging and copy the $sm command.",
+        "back": "← All projects",
+        "intro": "A web app to organise the character collection you build with Mudae, a Discord bot.",
+        "tag": "TypeScript, Vite, IndexedDB",
+        "sections": [
+          {
+            "title": "What it is",
+            "text": "Mudae gives you the collection as a long text list. Mudae Manager turns it into cards you can search, sort and group, then builds the command that applies your order in Discord.",
+            "icon": "case-about"
+          },
+          {
+            "title": "How it is used",
+            "list": [
+              "Paste the result of $mmi-ks: before saving, you review what changes.",
+              "Sort by dragging, with mouse, finger or keyboard, and group characters in categories like Discord channels.",
+              "Copy the $sm command, already split into messages of up to 2000 characters.",
+              "Keep one collection per Discord server, and back them up to a file."
+            ],
+            "icon": "case-play"
+          },
+          {
+            "title": "How it is built",
+            "list": [
+              "Strict TypeScript with no runtime dependencies, compiled with Vite.",
+              "No server: everything is stored in your browser with IndexedDB.",
+              "Tests with Vitest for the logic that could corrupt data; GitHub runs them on every push.",
+              "Published on Cloudflare Pages."
+            ],
+            "icon": "case-built"
+          },
+          {
+            "title": "My part and the code",
+            "text": "A personal project by Joan Vila Monguia.",
+            "icon": "case-mine",
+            "link": "See the code on GitHub",
+            "live": "Open Mudae Manager"
+          }
+        ]
+      },
+      "ca": {
+        "title": "Mudae Manager: ordena la col·lecció de Mudae | Joan Vila",
+        "desc": "Mudae Manager, una web de Joan Vila Monguia en TypeScript estricte: importa la col·lecció del bot Mudae, ordena-la arrossegant i copia la comanda $sm.",
+        "back": "← Tots els projectes",
+        "intro": "Una web per ordenar la col·lecció de personatges que fas amb Mudae, un bot de Discord.",
+        "tag": "TypeScript, Vite, IndexedDB",
+        "sections": [
+          {
+            "title": "Què és",
+            "text": "Mudae et dona la col·lecció com una llista de text llarga. Mudae Manager la converteix en cartes que pots cercar, ordenar i agrupar, i genera la comanda que aplica el teu ordre a Discord.",
+            "icon": "case-about"
+          },
+          {
+            "title": "Com es fa servir",
+            "list": [
+              "Enganxa el resultat de $mmi-ks: abans de desar, revises què canvia.",
+              "Ordena arrossegant, amb ratolí, dit o teclat, i agrupa personatges en categories com els canals de Discord.",
+              "Copia la comanda $sm, ja partida en missatges de fins a 2000 caràcters.",
+              "Tens una col·lecció per servidor de Discord i en pots fer una còpia en un fitxer."
+            ],
+            "icon": "case-play"
+          },
+          {
+            "title": "Com està fet",
+            "list": [
+              "TypeScript estricte sense dependències d'execució, compilat amb Vite.",
+              "Sense servidor: tot es desa al navegador amb IndexedDB.",
+              "Proves amb Vitest per a la lògica que podria corrompre dades; GitHub les passa a cada pujada.",
+              "Publicat a Cloudflare Pages."
+            ],
+            "icon": "case-built"
+          },
+          {
+            "title": "La meva part i el codi",
+            "text": "Un projecte personal de Joan Vila Monguia.",
+            "icon": "case-mine",
+            "link": "Veure el codi a GitHub",
+            "live": "Obre Mudae Manager"
+          }
+        ]
+      },
+      "es": {
+        "title": "Mudae Manager: ordena tu colección de Mudae | Joan Vila",
+        "desc": "Mudae Manager, una web de Joan Vila Monguia en TypeScript estricto: importa tu colección del bot Mudae, ordénala arrastrando y copia el comando $sm.",
+        "back": "← Todos los proyectos",
+        "intro": "Una web para ordenar la colección de personajes que haces con Mudae, un bot de Discord.",
+        "tag": "TypeScript, Vite, IndexedDB",
+        "sections": [
+          {
+            "title": "Qué es",
+            "text": "Mudae te da la colección como una lista de texto larga. Mudae Manager la convierte en cartas que puedes buscar, ordenar y agrupar, y genera el comando que aplica tu orden en Discord.",
+            "icon": "case-about"
+          },
+          {
+            "title": "Cómo se usa",
+            "list": [
+              "Pega el resultado de $mmi-ks: antes de guardar, revisas qué cambia.",
+              "Ordena arrastrando, con ratón, dedo o teclado, y agrupa personajes en categorías como los canales de Discord.",
+              "Copia el comando $sm, ya partido en mensajes de hasta 2000 caracteres.",
+              "Tienes una colección por servidor de Discord y puedes hacer una copia en un archivo."
+            ],
+            "icon": "case-play"
+          },
+          {
+            "title": "Cómo está hecho",
+            "list": [
+              "TypeScript estricto sin dependencias de ejecución, compilado con Vite.",
+              "Sin servidor: todo se guarda en el navegador con IndexedDB.",
+              "Tests con Vitest para la lógica que podría corromper datos; GitHub los ejecuta en cada subida.",
+              "Publicado en Cloudflare Pages."
+            ],
+            "icon": "case-built"
+          },
+          {
+            "title": "Mi parte y el código",
+            "text": "Un proyecto personal de Joan Vila Monguia.",
+            "icon": "case-mine",
+            "link": "Ver el código en GitHub",
+            "live": "Abrir Mudae Manager"
+          }
+        ]
+      }
+    }
+  }
+}

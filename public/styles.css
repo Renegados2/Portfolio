@@ -1,0 +1,202 @@
+@font-face{font-family:Display;src:url(assets/fonts/display.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Text;src:url(assets/fonts/text.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Text;src:url(assets/fonts/text600.woff2) format("woff2");font-weight:600;font-display:swap}
+
+:root{--bg:#f4f5f3;--fg:#111311;--mu:#525752;--li:#11131124;--ac:#b82d0e;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b0b0b;--fg:#f1f2ef;--mu:#a9ada7;--li:#f1f2ef24;--ac:#ff6a45;color-scheme:dark}
+/* Without JavaScript, follow the system setting */
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#0b0b0b;--fg:#f1f2ef;--mu:#a9ada7;--li:#f1f2ef24;--ac:#ff6a45;color-scheme:dark}:root:not([data-theme]) img.black{display:none}:root:not([data-theme]) img.white{display:block}}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/28px Text,system-ui,sans-serif}
+a{color:var(--fg);text-decoration-color:var(--ac);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{color:var(--ac)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:4px}
+h1,h2,h3{font-family:Display,system-ui,sans-serif;font-weight:600;margin:0}
+h1{font-size:clamp(36px,5vw,64px);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:32px;line-height:40px;margin-bottom:24px}
+h3{font-size:24px;line-height:32px}
+p{margin:8px 0}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+.skip,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{width:auto;height:auto;clip-path:none;top:8px;left:8px;background:var(--bg);padding:8px 12px}
+
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;padding:24px 0}
+.home{margin-right:auto}
+nav,.tools{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.tools{font-size:15px}
+.langs{gap:12px}
+.langs a:not([aria-current]){text-decoration:none;color:var(--mu)}
+button{font:inherit;color:var(--fg);background:none;border:1px solid var(--li);border-radius:8px;padding:4px 12px;cursor:pointer}
+#theme{display:flex;align-items:center;gap:8px;background:var(--fg);color:var(--bg);border-color:var(--fg);font-weight:600;padding:8px 16px}
+#theme[hidden]{display:none}
+
+img.white{display:none}
+:root[data-theme="dark"] img.black{display:none}
+:root[data-theme="dark"] img.white{display:block}
+img.black{display:block}
+.mini{width:48px;height:auto}
+
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center;padding-top:64px}
+.big{width:100%;height:auto}
+.intro{color:var(--mu);font-size:19px;max-width:34rem;margin-top:24px}
+
+section,footer{margin-top:96px;scroll-margin-top:24px}
+footer{padding-bottom:64px}
+.p{display:grid;grid-template-columns:4fr 6fr 2fr;column-gap:24px;align-content:start;padding:24px 0;border-top:1px solid var(--li)}
+.p p{margin:0}
+.p h3{grid-row:1/span 2}
+.p .d{grid-column:2}
+.p .stack{grid-column:2;color:var(--mu);font-size:14px}
+.p .links{grid-column:3;grid-row:1;justify-content:end}
+.links{display:flex;gap:20px;font-weight:600}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--li)}
+dt{font-weight:600}
+dd{margin:0}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;gap:8px;padding-top:0}
+  .big{max-width:200px;order:-1}
+  .p{display:flex;flex-direction:column}
+  /* Links sit above the description, so "Open it" is reached sooner */
+  .p h3{order:-2}
+  .p .links{order:-1;margin:4px 0 8px}
+  dl div{display:block}
+  section,footer{margin-top:64px}
+}
+
+/* Motion */
+html{scroll-behavior:smooth}
+
+/* Underline that draws from start to end */
+a:not(.home){
+  text-decoration:none;padding-bottom:2px;
+  background-image:linear-gradient(var(--ac),var(--ac)),linear-gradient(var(--li),var(--li));
+  background-repeat:no-repeat;background-position:0 100%,0 100%;background-size:0 2px,100% 2px;
+  transition:background-size .35s cubic-bezier(.22,1,.36,1),color .2s;
+}
+a:not(.home):hover,a:not(.home):focus-visible,a[aria-current]{background-size:100% 2px,100% 2px}
+nav a:not(.home){background-size:0 2px,0 2px}
+nav a:not(.home):hover,nav a:not(.home):focus-visible,nav a[aria-current]{background-size:100% 2px,0 2px}
+
+#theme{transition:transform .15s,opacity .2s}
+#theme:hover{opacity:.85}
+#theme:active{transform:scale(.97)}
+.home img{transition:transform .2s}
+.home:hover img{transform:translateY(-2px)}
+.p h3{transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.p:hover h3{transform:translateX(8px)}
+
+/* Theme and language changes cross-fade */
+::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
+
+/* One short entrance on load */
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.hero>*,#projects{animation:rise .5s cubic-bezier(.22,1,.36,1) backwards}
+.hero>img{animation-delay:.06s}
+#projects{animation-delay:.12s}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+/* Icons: Lucide (ISC), GitHub mark from Simple Icons (CC0) */
+.i{width:18px;height:18px;flex:none;vertical-align:-3px}
+h2,h3,dt{display:flex;align-items:center;gap:10px}
+h2 .i{width:26px;height:26px;color:var(--ac)}
+h3 .i{width:20px;height:20px;color:var(--mu)}
+a .i{margin-right:6px}
+.sun,:root[data-theme="dark"] .moon{display:none}
+:root[data-theme="dark"] .sun{display:block}
+
+/* Technology logos (Devicon, MIT; Simple Icons, CC0). Trademarks belong to their owners */
+.ink{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 28px}
+.ink li{display:flex;align-items:center;gap:10px;transition:transform .2s}
+.ink li:hover{transform:translateY(-2px)}
+.ink .l{width:24px;height:24px;flex:none}
+@media (max-width:720px){dl dd .ink{margin-top:12px}}
+
+.contact{display:flex;flex-wrap:wrap;gap:12px 28px}
+
+/* Project rows line up at the top; links keep their own height */
+.p h3,.p .links{align-self:start}
+.p h3{line-height:28px}
+.links{align-items:flex-start}
+.links a{white-space:nowrap}
+@media (min-width:721px){.p{grid-template-columns:4fr 6fr 190px}}
+
+/* Project titles look like headings; the underline draws on hover */
+.p h3 a{color:inherit;background-size:0 2px,0 2px}
+.p h3 a:hover,.p h3 a:focus-visible{background-size:100% 2px,0 2px}
+.p h3 a:hover{color:var(--ac)}
+
+/* Medium widths: the menu takes its own row, so the header buttons stay together */
+@media (min-width:721px) and (max-width:900px){.top>nav{order:1;width:100%}}
+
+/* Degrees and languages */
+.titles,.spoken{list-style:none;margin:0;padding:0}
+.titles li{display:grid;grid-template-columns:5fr 7fr;gap:8px 48px;padding:24px 0;border-top:1px solid var(--li)}
+.titles h3{display:block;line-height:28px}
+.school{display:flex;flex-wrap:wrap;align-items:center;column-gap:12px;row-gap:4px;margin:4px 0 0;color:var(--mu);font-size:15px}
+.titles li>p{margin:0;max-width:36rem}
+.langhead{margin:40px 0 0;padding-bottom:16px;border-bottom:1px solid var(--li)}
+.spoken{display:flex;flex-wrap:wrap;gap:16px 64px;padding-top:16px}
+.spoken li{display:flex;flex-direction:column}
+.spoken strong{font:600 28px/36px Display,system-ui,sans-serif}
+.spoken span{color:var(--mu)}
+@media (max-width:720px){.titles li{grid-template-columns:1fr;gap:12px}.spoken{gap:16px 32px}}
+
+/* Tags: a marker stripe instead of a pill */
+.tag{display:inline-flex;align-items:center;gap:8px;border-left:3px solid var(--ac);background:var(--li);padding:2px 12px;font-size:14px;line-height:24px;font-weight:600;color:var(--fg)}
+.hero .tag{margin-top:16px}
+
+/* Small screens: compact top, so the first project is reached sooner */
+@media (max-width:720px){
+  .top{gap:8px 16px;padding:8px 0}
+  .top>nav{order:1;width:100%;column-gap:12px}
+  .hero .intro{margin-top:4px}
+  .hero .tag{margin-top:4px}
+  #projects{margin-top:16px}
+  #projects h2{margin-bottom:4px}
+  #projects .p:first-of-type{padding-top:12px}
+}
+.langhead .i{color:var(--ac)}
+.commission{margin:0 0 20px;color:var(--mu)}
+
+/* Project page */
+.case{padding-top:32px}
+.case .back{margin-bottom:24px;font-size:15px}
+.case section{margin-top:56px;max-width:44rem}
+.case h2{font-size:26px;line-height:34px;margin-bottom:12px}
+.case ul{margin:0;padding-left:20px}
+.case li{margin:8px 0}
+.case li::marker{color:var(--ac)}
+.case section .links{margin-top:16px}
+
+/* Technology logos under each project name */
+.p .stack{grid-column:1;grid-row:2;align-self:start;display:flex;flex-wrap:wrap;gap:14px;list-style:none;margin:10px 0 0;padding:0;color:var(--fg)}
+.p .stack li{display:flex}
+.p .stack .l{width:22px;height:22px}
+.p h3{grid-row:1}
+.p .d{grid-row:1/span 2}
+@media (max-width:720px){.p .stack{order:-2;margin:8px 0 0}.p h3{order:-3}}
+@media (min-width:721px){.p{grid-template-rows:auto 1fr}}
+
+/* Easier scanning: technologies in aligned columns, shorter text lines */
+#skills .ink{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:14px 18px}
+
+/* Visual hierarchy: name, then role; section titles above project names; names above descriptions */
+h1 .role{display:block;margin-top:14px;font-size:max(.5em,21px);line-height:1.2;letter-spacing:-.01em;color:var(--mu)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:pre}
+h2{font-size:40px;line-height:48px}
+.p h3{font-size:22px}
+.intro{color:var(--fg)}
+.p .d{color:color-mix(in srgb,var(--fg) 82%,var(--bg))}
+/* About 60 characters a line */
+.intro,.p .d,#education p[data-i18n],.case p,.case li,.commission{max-width:54ch}
+/* A project can have three links (open, details, code) */
+.p .links{flex-wrap:wrap;row-gap:8px}
+@media (min-width:1000px){.p{grid-template-columns:3fr 6fr 290px}}
+@media (min-width:721px){.p .links{grid-row:1/span 2}}
